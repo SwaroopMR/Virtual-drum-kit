@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState, useRef } from 'react'
 import { useRouter } from 'next/navigation'
+import Link from 'next/link'
 import { useSupabase } from '@/components/SupabaseProvider'
 import { AntiqueBeatsSynth } from '@/lib/audio/synth'
 import Visualizer from '@/components/Visualizer'
