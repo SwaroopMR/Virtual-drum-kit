@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme {
+  --color-antique-black: #0D0D0D;
+  --color-antique-gold: #D4AF37;
+  --color-antique-gold-light: #F3E5AB;
+  --color-antique-gold-dark: #AA7C11;
+  --color-ivory: #F8F5E9;
+  --color-ivory-dark: #E5DFD3;
+  --font-serif: "Cinzel", Georgia, serif;
+  --font-body: "Lora", Garamond, serif;
+}
+
+:root {
+  --background: #0D0D0D;
+  --foreground: #F8F5E9;
+}
+
+body {
+  background-color: #0D0D0D;
+  color: #F8F5E9;
+  font-family: "Lora", Garamond, serif;
+  background-image: 
+    radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.04) 0%, transparent 80%),
+    linear-gradient(rgba(13, 13, 13, 0.98), rgba(13, 13, 13, 0.98));
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0D0D0D;
+  border-left: 1px solid rgba(212, 175, 55, 0.1);
+}
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 4px;
+  border: 2px solid #0D0D0D;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F3E5AB;
+}
+
+/* Custom Utility Classes for Victorian Theme */
+.antique-border {
+  border: 2px solid #D4AF37;
+  position: relative;
+}
+
+.antique-border::before {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  right: 3px;
+  bottom: 3px;
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  pointer-events: none;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(to right, #D4AF37 0%, #F3E5AB 50%, #AA7C11 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #AA7C11 0%, #D4AF37 50%, #F3E5AB 100%);
+}
+
+.gold-glow {
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.2);
+}
+
+.gold-glow-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.gold-glow-hover:hover {
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.35);
+  border-color: #F3E5AB;
+}
+
+/* Aged Paper background effect */
+.aged-paper {
+  background-color: #F8F5E9;
+  color: #0D0D0D;
+  background-image: radial-gradient(rgba(0, 0, 0, 0.05) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Wood board texture background */
+.polished-wood {
+  background: linear-gradient(135deg, #1C120C 0%, #0F0906 100%);
+  border: 2px solid #D4AF37;
+  box-shadow: inset 0 0 45px rgba(0, 0, 0, 0.85), 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* Ornate corner frames */
+.ornate-corner {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border: 1.5px solid #D4AF37;
+  pointer-events: none;
+}
+.ornate-corner-tl { top: 5px; left: 5px; border-right: none; border-bottom: none; }
+.ornate-corner-tr { top: 5px; right: 5px; border-left: none; border-bottom: none; }
+.ornate-corner-bl { bottom: 5px; left: 5px; border-right: none; border-top: none; }
+.ornate-corner-br { bottom: 5px; right: 5px; border-left: none; border-top: none; }
